@@ -24,3 +24,9 @@ If we consider the model of the 2 body problem and we proceed to set one of the 
 # Results third question
 
 If we consider the model of the N-body problem and we proceed to set one of the masses to 0, the other **2** bodies goes out like there is no acceleration, with a uniform rectilinear motion. This is very interesting, so the mass of a single body has so much influence over the other bodies, by completing eliminating it, likely a multiplication it erases everything else. I would like to avoid this, are needed more thoughts about this aspect.
+
+### Team
+
+<a href="https://github.com/kiogre/PINN/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=kiogre/PINN" />
+</a>
